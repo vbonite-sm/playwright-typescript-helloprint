@@ -28,7 +28,7 @@ tests/
 │   ├── BasePage.ts        # Base page object
 │   ├── HelloPrintPage.ts  # Product & cart interactions
 │   └── SearchPage.ts      # Search functionality
-└── specs/
+└── e2e/
     ├── checkout.spec.ts   # Checkout flow tests
     ├── search.spec.ts     # Search functionality tests
     ├── pricing.spec.ts    # Dynamic pricing tests
