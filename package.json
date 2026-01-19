@@ -1,0 +1,51 @@
+{
+  "name": "helloprint-checkout-tests",
+  "version": "1.0.0",
+  "description": "End-to-end checkout tests for HelloPrint with POM and AAA pattern",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:checkout": "playwright test tests/specs/checkout.spec.ts --project=chromium",
+    "test:checkout:en": "playwright test tests/specs/checkout.spec.ts --grep \"English\" --project=chromium",
+    "test:checkout:fr": "playwright test tests/specs/checkout.spec.ts --grep \"French\" --project=chromium",
+    "test:checkout:cross": "playwright test tests/specs/checkout.spec.ts --grep \"Cross-locale\" --project=chromium",
+    "test:search": "playwright test tests/specs/search.spec.ts --project=chromium",
+    "test:search:en": "playwright test tests/specs/search.spec.ts --grep \"English\" --project=chromium",
+    "test:search:fr": "playwright test tests/specs/search.spec.ts --grep \"French\" --project=chromium",
+    "test:pricing": "playwright test tests/specs/pricing.spec.ts --project=chromium",
+    "test:pricing:en": "playwright test tests/specs/pricing.spec.ts --grep \"English\" --project=chromium",
+    "test:pricing:fr": "playwright test tests/specs/pricing.spec.ts --grep \"French\" --project=chromium",
+    "test:cart": "playwright test tests/specs/cart.spec.ts --project=chromium",
+    "test:cart:en": "playwright test tests/specs/cart.spec.ts --grep \"English\" --project=chromium",
+    "test:cart:fr": "playwright test tests/specs/cart.spec.ts --grep \"French\" --project=chromium",
+    "test:checkout:all-browsers": "playwright test tests/specs/checkout.spec.ts",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project=mobile-chrome --project=mobile-safari",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:trace": "playwright test --trace on",
+    "report": "playwright show-report",
+    "clean": "rimraf playwright-report test-results",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "helloprint",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.56",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.9.3"
+  }
+}
